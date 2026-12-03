@@ -7,7 +7,7 @@ name = "ruTorrent"
 description.en = "Web front-end for rTorrent"
 description.fr = "Interface web frontale pour rTorrent"
 
-version = "5.3.27~ynh1"
+version = "5.3.28~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -42,8 +42,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/Novik/ruTorrent/archive/refs/tags/v5.3.27.tar.gz"
-    sha256 = "dc148b404adcc364ffafe5bc9812231b1ffee1667ced82754075886b56b02ea6"
+    url = "https://github.com/Novik/ruTorrent/archive/refs/tags/v5.3.28.tar.gz"
+    sha256 = "94cdf527d6702ea361ad398a343a4c97240e3432836a50a94649699323cca7c9"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
